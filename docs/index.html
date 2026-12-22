@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EEE3266 Etkileşimli Modüller</title>
+<style>
+html,body{height:100%}body{margin:0;display:flex;flex-direction:column;background:#fff;color:#1F2933;font:17px/1.4 Calibri,Carlito,"Segoe UI",system-ui,sans-serif}
+header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 16px;background:#17566B}
+h1{font-size:18px;margin:0 12px 0 0;color:#fff}select,button{font:inherit;min-height:44px;border:0;border-radius:4px;padding:6px 12px;background:#fff;color:#17566B}select{flex:1 1 240px;min-width:0;max-width:560px}button{cursor:pointer}button:disabled{opacity:.5;cursor:default}:focus-visible{outline:3px solid #F3DDC9;outline-offset:2px}
+iframe{flex:1;width:100%;border:0;min-height:0}
+</style></head><body><header><h1>EEE3266</h1><button id="geri" type="button">Önceki</button><select id="hafta" aria-label="Hafta seçin"><option value="1">Hafta 1: Python'a Isınma ve İlk Veri Hikâyesi</option><option value="2">Hafta 2: Veri Temizleme ve Görselleştirme</option><option value="3">Hafta 3: Regresyon: Santral Üretimini Tahmin Etmek</option><option value="4">Hafta 4: Sınıflandırma: Trafo Yağındaki Gazdan Arıza Teşhisi</option><option value="5">Hafta 5: Karar Ağaçları ve Rastgele Orman: Rüzgâr Türbini</option><option value="6">Hafta 6: Sinyalden Özelliğe: Rulman Arızası Teşhisi</option><option value="7">Hafta 7: Kümeleme ve PCA: Benzer Aboneleri Bulmak</option><option value="8">Hafta 8: Ara Sınav ve Anomali Tespiti</option><option value="9">Hafta 9: Yapay Sinir Ağı: Motor Akımından Arıza Teşhisi</option><option value="10">Hafta 10: CNN: Baskılı Devre Kartı Kusurları</option><option value="11">Hafta 11: Transfer Öğrenme: Güneş Hücresi Kusurları</option><option value="12">Hafta 12: Akımdan Resme: Motor Sargısında Kısa Devre</option><option value="13">Hafta 13: Zaman Serisi: Trafo Yağ Sıcaklığı Tahmini</option><option value="14">Hafta 14: Metin, Dikkat ve Büyük Dil Modelleri</option><option value="15">Hafta 15: TinyML, Proje Sunumları ve Dönem Özeti</option></select><button id="ileri" type="button">Sonraki</button></header><iframe id="cerceve" title="Haftanın modülü"></iframe>
+<script>
+{
+const s=document.getElementById('hafta'),f=document.getElementById('cerceve'),g=document.getElementById('geri'),i=document.getElementById('ileri');
+const git=n=>{n=Math.min(15,Math.max(1,n||1));s.value=n;g.disabled=n==1;i.disabled=n==15;const u='hafta'+String(n).padStart(2,'0')+'.html';if(f.getAttribute('src')!==u)f.src=u;};
+const oku=()=>git(parseInt(location.hash.replace('#hafta-','')));
+const sec=n=>{try{location.hash='hafta-'+n}catch(e){}git(n)};
+s.onchange=()=>sec(+s.value);g.onclick=()=>sec(+s.value-1);i.onclick=()=>sec(+s.value+1);
+addEventListener('hashchange',oku);oku();
+}
+</script></body></html>
