@@ -6,7 +6,7 @@ This repository contains weekly lecture notes, hands-on code examples, and refer
 
 Bu depo, Balıkesir Üniversitesi (BAUN) Elektrik-Elektronik Mühendisliği Bölümü 3. sınıf seçmeli **EEE3266 Yapay Zeka Yöntemleri ve Uygulamaları** dersine ait haftalık ders notlarını, uygulamalı kod örneklerini ve etkileşimli ders modüllerini içermektedir.
 
-**Etkileşimli modüller (tarayıcıda açılır, kurulum gerekmez):** [https://sevdanurgenc.github.io/Artificial-Intelligence-Methods-and-Applications-EEE-Lecture-Notes/](https://sevdanurgenc.github.io/Artificial-Intelligence-Methods-and-Applications-EEE-Lecture-Notes/)
+**Etkileşimli modüller (tarayıcıda açılır, kurulum gerekmez):** [https://sevdanurgenc.github.io/Artificial-Intelligence-Methods-And-Applications-EEE-Lecture-Notes/](https://sevdanurgenc.github.io/Artificial-Intelligence-Methods-And-Applications-EEE-Lecture-Notes/)
 
 ---
 
